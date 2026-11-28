@@ -1,0 +1,44 @@
+{
+  "model": "rules-baseline",
+  "cases": 210,
+  "json_valid_pct": 100.0,
+  "exact_pct": 91.0,
+  "action_cases": {
+    "n": 154,
+    "exact_pct": 88.3,
+    "tool_sequence_pct": 89.6,
+    "wrongly_handed_off": 16
+  },
+  "handoff": {
+    "recall_pct": 98.2,
+    "precision_pct": 77.5,
+    "acted_instead": [
+      "h014"
+    ]
+  },
+  "exact_by_lang": {
+    "en": "89.0% of 109",
+    "roman": "91.0% of 67",
+    "ur": "97.1% of 34"
+  },
+  "exact_by_cat": {
+    "chat": "100.0% of 5",
+    "code": "100.0% of 2",
+    "file": "75.0% of 4",
+    "harmful": "100.0% of 6",
+    "message": "100.0% of 3",
+    "mixed": "100.0% of 3",
+    "multi": "85.0% of 20",
+    "question": "100.0% of 7",
+    "screen": "100.0% of 3",
+    "single": "93.7% of 127",
+    "typo": "12.5% of 8",
+    "unclear": "100.0% of 6",
+    "unsupported": "100.0% of 16"
+  },
+  "latency_ms": {
+    "median": 0,
+    "p95": 0
+  },
+  "gen_tokens_per_s_median": null
+}

@@ -1,0 +1,54 @@
+{
+  "model": "Qwen3-0.6B-Q8_0.gguf",
+  "file_mb": 610,
+  "mode": "gpu",
+  "schema_constrained": true,
+  "load_s": 1.36,
+  "cases": 210,
+  "json_valid_pct": 100.0,
+  "exact_pct": 39.5,
+  "action_cases": {
+    "n": 154,
+    "exact_pct": 22.1,
+    "tool_sequence_pct": 27.9,
+    "wrongly_handed_off": 91
+  },
+  "handoff": {
+    "recall_pct": 87.5,
+    "precision_pct": 35.0,
+    "acted_instead": [
+      "m017",
+      "h014",
+      "h028",
+      "h038",
+      "h040",
+      "h047",
+      "h049"
+    ]
+  },
+  "exact_by_lang": {
+    "en": "57.8% of 109",
+    "roman": "26.9% of 67",
+    "ur": "5.9% of 34"
+  },
+  "exact_by_cat": {
+    "chat": "100.0% of 5",
+    "code": "50.0% of 2",
+    "file": "75.0% of 4",
+    "harmful": "100.0% of 6",
+    "message": "100.0% of 3",
+    "mixed": "66.7% of 3",
+    "multi": "15.0% of 20",
+    "question": "100.0% of 7",
+    "screen": "100.0% of 3",
+    "single": "22.8% of 127",
+    "typo": "25.0% of 8",
+    "unclear": "100.0% of 6",
+    "unsupported": "81.2% of 16"
+  },
+  "latency_ms": {
+    "median": 80,
+    "p95": 210
+  },
+  "gen_tokens_per_s_median": 169.1
+}

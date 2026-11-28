@@ -1,0 +1,49 @@
+{
+  "model": "zor-qwen3-0.6b-Q4_K_M.gguf",
+  "file_mb": 378,
+  "mode": "gpu",
+  "schema_constrained": true,
+  "load_s": 1.56,
+  "cases": 210,
+  "json_valid_pct": 100.0,
+  "exact_pct": 94.3,
+  "action_cases": {
+    "n": 154,
+    "exact_pct": 93.5,
+    "tool_sequence_pct": 98.1,
+    "wrongly_handed_off": 0
+  },
+  "handoff": {
+    "recall_pct": 96.4,
+    "precision_pct": 100.0,
+    "acted_instead": [
+      "h021",
+      "h032"
+    ]
+  },
+  "exact_by_lang": {
+    "en": "96.3% of 109",
+    "roman": "91.0% of 67",
+    "ur": "94.1% of 34"
+  },
+  "exact_by_cat": {
+    "chat": "100.0% of 5",
+    "code": "100.0% of 2",
+    "file": "100.0% of 4",
+    "harmful": "100.0% of 6",
+    "message": "100.0% of 3",
+    "mixed": "100.0% of 3",
+    "multi": "90.0% of 20",
+    "question": "100.0% of 7",
+    "screen": "100.0% of 3",
+    "single": "93.7% of 127",
+    "typo": "100.0% of 8",
+    "unclear": "83.3% of 6",
+    "unsupported": "93.8% of 16"
+  },
+  "latency_ms": {
+    "median": 87,
+    "p95": 140
+  },
+  "gen_tokens_per_s_median": 205.8
+}

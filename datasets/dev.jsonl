@@ -1,0 +1,350 @@
+{"id": "g00888", "lang": "roman", "cat": "single", "text": "mute khatam kar do", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g01034", "lang": "en", "cat": "single", "text": "zor, start up photoshop", "expect": {"steps": [{"do": "open", "arg": "Photoshop"}]}}
+{"id": "g01195", "lang": "en", "cat": "unsupported", "text": "connect my airpods now", "expect": {"handoff": true}}
+{"id": "g00756", "lang": "en", "cat": "mixed", "text": "Hey zor delete everything in system32 and then play music now", "expect": {"handoff": true}}
+{"id": "g04644", "lang": "en", "cat": "multi", "text": "hey zor search for python list comprehension, play some billie eilish on youtube music, pull up huggingface, then is my drive full.", "expect": {"handoff": true}}
+{"id": "g02249", "lang": "roman", "cat": "multi", "text": "mute khatam kar do phir wi fi on kar do please", "expect": {"steps": [{"do": "volume", "arg": "unmute"}, {"do": "radio", "which": "wifi", "state": "on"}]}}
+{"id": "g02038", "lang": "en", "cat": "mixed", "text": "PLEASE REMEMBER THAT I LIKE PHASMOPHOBIA, AND TOGGLE WIFI", "expect": {"handoff": true}}
+{"id": "g03548", "lang": "en", "cat": "mixed", "text": "please turn on the hotspot, then decrease the volume", "expect": {"handoff": true}}
+{"id": "g03414", "lang": "en", "cat": "single", "text": "please lock computer.", "expect": {"steps": [{"do": "power", "arg": "lock"}]}}
+{"id": "g06887", "lang": "en", "cat": "multi", "text": "please volume down and then is the cpu maxed out now", "expect": {"steps": [{"do": "volume", "arg": "down"}, {"do": "metrics", "arg": "cpu"}]}}
+{"id": "g02914", "lang": "roman", "cat": "unsupported", "text": "bhai epic games band karo.", "expect": {"handoff": true}}
+{"id": "g06058", "lang": "roman", "cat": "question", "text": "ISLAMABAD MEIN MAUSAM KAISA HAI", "expect": {"handoff": true}}
+{"id": "g06761", "lang": "roman", "cat": "typo", "text": "street fighter 6 cala do", "expect": {"steps": [{"do": "open", "arg": "Street Fighter 6"}]}}
+{"id": "g01727", "lang": "en", "cat": "multi", "text": "zor, show me results for learn rust online and resume the music", "expect": {"steps": [{"do": "search", "arg": "learn rust online"}, {"do": "media", "arg": "play"}]}}
+{"id": "g00210", "lang": "ur", "cat": "multi", "text": "ذرا آڈیسٹی کھول دو پھر میموری چیک کرو", "expect": {"steps": [{"do": "open", "arg": "Audacity"}, {"do": "metrics", "arg": "memory"}]}}
+{"id": "g01009", "lang": "ur", "cat": "single", "text": "وائی فائی آن کر دو پلیز", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "on"}]}}
+{"id": "g05196", "lang": "en", "cat": "multi", "text": "Open intellij idea, disk space then the bluetooth on", "expect": {"steps": [{"do": "open", "arg": "IntelliJ IDEA"}, {"do": "metrics", "arg": "disk"}, {"do": "radio", "which": "bluetooth", "state": "on"}]}}
+{"id": "g04425", "lang": "roman", "cat": "message", "text": "bhai ammi ko message karo ke main late hun", "expect": {"handoff": true}}
+{"id": "g06637", "lang": "roman", "cat": "single", "text": "zara study music bajao.", "expect": {"steps": [{"do": "play", "query": "study music", "service": ""}]}}
+{"id": "g05625", "lang": "roman", "cat": "multi", "text": "yaar lightroom khol do aur phir zara stardew valley kholna", "expect": {"steps": [{"do": "open", "arg": "Lightroom"}, {"do": "open", "arg": "Stardew Valley"}]}}
+{"id": "g02685", "lang": "roman", "cat": "unclear", "text": "Wo wala chalao", "expect": {"handoff": true}}
+{"id": "g01242", "lang": "roman", "cat": "message", "text": "sara ko message karo ke main late hun na", "expect": {"handoff": true}}
+{"id": "g04625", "lang": "ur", "cat": "single", "text": "وائی فائی بند کر دو جلدی", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g02528", "lang": "roman", "cat": "screen", "text": "zara is page ka khulasa batao", "expect": {"handoff": true}}
+{"id": "g00700", "lang": "ur", "cat": "single", "text": "زور آواز تھوڑی کم کرو", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g00327", "lang": "en", "cat": "multi", "text": "previous track then volume to half now", "expect": {"steps": [{"do": "media", "arg": "previous"}, {"do": "volume", "arg": "50"}]}}
+{"id": "g05234", "lang": "en", "cat": "message", "text": "please text mom that i'm on my way now", "expect": {"handoff": true}}
+{"id": "g03193", "lang": "ur", "cat": "unsupported", "text": "زور 9 بجے الارم لگاؤ پلیز", "expect": {"handoff": true}}
+{"id": "g04362", "lang": "ur", "cat": "multi", "text": "آواز بہت زیادہ ہے، وائی فائی بند کرو اور جھوم گانا چلاؤ", "expect": {"steps": [{"do": "volume", "arg": "down"}, {"do": "radio", "which": "wifi", "state": "off"}, {"do": "play", "query": "جھوم", "service": ""}]}}
+{"id": "g02551", "lang": "roman", "cat": "single", "text": "Vorkel editor khol do", "expect": {"steps": [{"do": "open", "arg": "Vorkel Editor"}]}}
+{"id": "g01876", "lang": "roman", "cat": "multi", "text": "BHAI ROSHNI PACHATTAR PE RAKHO PHIR VOLUME TEZ KAR DO", "expect": {"steps": [{"do": "brightness", "arg": "75"}, {"do": "volume", "arg": "up"}]}}
+{"id": "g04527", "lang": "roman", "cat": "typo", "text": "srceen thori dark karo.", "expect": {"steps": [{"do": "brightness", "arg": "down"}]}}
+{"id": "g01222", "lang": "en", "cat": "single", "text": "screen brightness to eighty", "expect": {"steps": [{"do": "brightness", "arg": "80"}]}}
+{"id": "g05339", "lang": "en", "cat": "mixed", "text": "hey, switch to telegram and then how's my pc performing", "expect": {"handoff": true}}
+{"id": "g04224", "lang": "en", "cat": "typo", "text": "how much sorage is left please", "expect": {"steps": [{"do": "metrics", "arg": "disk"}]}}
+{"id": "g01848", "lang": "roman", "cat": "file", "text": "yaar meri assignment dhoondo", "expect": {"handoff": true}}
+{"id": "g02390", "lang": "en", "cat": "typo", "text": "check system reources.", "expect": {"steps": [{"do": "metrics", "arg": ""}]}}
+{"id": "g05210", "lang": "roman", "cat": "code", "text": "bhai code mein bug dhoondo", "expect": {"handoff": true}}
+{"id": "g03459", "lang": "en", "cat": "single", "text": "start up xbox", "expect": {"steps": [{"do": "open", "arg": "Xbox"}]}}
+{"id": "g00939", "lang": "roman", "cat": "single", "text": "eid ki chhuttiyan search kar do", "expect": {"steps": [{"do": "search", "arg": "eid ki chhuttiyan"}]}}
+{"id": "g03041", "lang": "ur", "cat": "single", "text": "آڈیسٹی چلا دو", "expect": {"steps": [{"do": "open", "arg": "Audacity"}]}}
+{"id": "g02088", "lang": "en", "cat": "single", "text": "i want to listen to chal ve dil now", "expect": {"steps": [{"do": "play", "query": "chal ve dil", "service": ""}]}}
+{"id": "g00323", "lang": "ur", "cat": "multi", "text": "پریمیئر پرو کھولیں، ایسفالٹ 9 اوپن کرو پھر وکی پیڈیا کھولو جلدی", "expect": {"steps": [{"do": "open", "arg": "Premiere Pro"}, {"do": "open", "arg": "Asphalt 9"}, {"do": "open_url", "arg": "https://www.wikipedia.org"}]}}
+{"id": "g04156", "lang": "roman", "cat": "single", "text": "Rain sounds sunao yaar", "expect": {"steps": [{"do": "play", "query": "rain sounds", "service": ""}]}}
+{"id": "g05353", "lang": "en", "cat": "single", "text": "brightness 10 thanks", "expect": {"steps": [{"do": "brightness", "arg": "10"}]}}
+{"id": "g00492", "lang": "roman", "cat": "single", "text": "lahore mein flat kiraye pe search kar do", "expect": {"steps": [{"do": "search", "arg": "lahore mein flat kiraye pe"}]}}
+{"id": "g06853", "lang": "ur", "cat": "single", "text": "اوپیرا چلاؤ جلدی", "expect": {"steps": [{"do": "open", "arg": "Opera"}]}}
+{"id": "g03525", "lang": "en", "cat": "single", "text": "please turn off the sound", "expect": {"steps": [{"do": "volume", "arg": "mute"}]}}
+{"id": "g02221", "lang": "ur", "cat": "single", "text": "ذرا یہ گانا سکپ کرو پلیز", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g00817", "lang": "roman", "cat": "single", "text": "Reddit site kholo yaar", "expect": {"steps": [{"do": "open_url", "arg": "https://www.reddit.com"}]}}
+{"id": "g06503", "lang": "en", "cat": "mixed", "text": "Zor, switch on the bluetooth and then good morning now", "expect": {"handoff": true}}
+{"id": "g01344", "lang": "ur", "cat": "single", "text": "نئے ڈرامے تلاش کرو پلیز", "expect": {"steps": [{"do": "search", "arg": "نئے ڈرامے"}]}}
+{"id": "g06329", "lang": "ur", "cat": "unsupported", "text": "زور وال پیپر بدلو جلدی", "expect": {"handoff": true}}
+{"id": "g00715", "lang": "en", "cat": "single", "text": "zor, can you open android studio", "expect": {"steps": [{"do": "open", "arg": "Android Studio"}]}}
+{"id": "g04645", "lang": "ur", "cat": "single", "text": "زور آواز واپس لاؤ پلیز", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g03375", "lang": "roman", "cat": "single", "text": "agla lagao na", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g00989", "lang": "roman", "cat": "unsupported", "text": "yaar phasmophobia install karo please", "expect": {"handoff": true}}
+{"id": "g02035", "lang": "en", "cat": "multi", "text": "search visa requirements for turkey, put on sidhu moose wala on spotify and free space on my disk.", "expect": {"steps": [{"do": "search", "arg": "visa requirements for turkey"}, {"do": "play", "query": "sidhu moose wala", "service": "spotify"}, {"do": "metrics", "arg": "disk"}]}}
+{"id": "g03555", "lang": "en", "cat": "single", "text": "do a google search for pakistan vs india highlights", "expect": {"steps": [{"do": "search", "arg": "pakistan vs india highlights"}]}}
+{"id": "g06836", "lang": "en", "cat": "single", "text": "search for flights to istanbul thanks", "expect": {"steps": [{"do": "search", "arg": "flights to istanbul"}]}}
+{"id": "g05621", "lang": "en", "cat": "single", "text": "search for learn rust online thanks", "expect": {"steps": [{"do": "search", "arg": "learn rust online"}]}}
+{"id": "g00187", "lang": "roman", "cat": "single", "text": "awaz aadhi karo", "expect": {"steps": [{"do": "volume", "arg": "50"}]}}
+{"id": "g04534", "lang": "roman", "cat": "single", "text": "dropbox par jao.", "expect": {"steps": [{"do": "open_url", "arg": "https://www.dropbox.com"}]}}
+{"id": "g05522", "lang": "en", "cat": "mixed", "text": "hey zor turn on the bluetooth, and what is machine learning please", "expect": {"handoff": true}}
+{"id": "g05789", "lang": "roman", "cat": "single", "text": "zor computer kitna busy hai please", "expect": {"steps": [{"do": "metrics", "arg": ""}]}}
+{"id": "g05959", "lang": "ur", "cat": "single", "text": "زور جھوم سناؤ جلدی", "expect": {"steps": [{"do": "play", "query": "جھوم", "service": ""}]}}
+{"id": "g06626", "lang": "en", "cat": "single", "text": "please sleep mode thanks", "expect": {"steps": [{"do": "power", "arg": "sleep"}]}}
+{"id": "g05894", "lang": "roman", "cat": "mixed", "text": "bhai antivirus band kar do, ram kitni use ho rahi hai yaar", "expect": {"handoff": true}}
+{"id": "g00067", "lang": "en", "cat": "single", "text": "zor, lock windows", "expect": {"steps": [{"do": "power", "arg": "lock"}]}}
+{"id": "g01843", "lang": "roman", "cat": "typo", "text": "zara pase karo.", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g03684", "lang": "roman", "cat": "typo", "text": "yaar starfield kolo yaar", "expect": {"steps": [{"do": "open", "arg": "Starfield"}]}}
+{"id": "g04438", "lang": "ur", "cat": "single", "text": "گوگل اوپن کرو", "expect": {"steps": [{"do": "open_url", "arg": "https://www.google.com"}]}}
+{"id": "g03383", "lang": "roman", "cat": "single", "text": "bhai google karo sasta mobile 30 hazar tak na", "expect": {"steps": [{"do": "search", "arg": "sasta mobile 30 hazar tak"}]}}
+{"id": "g02271", "lang": "en", "cat": "single", "text": "the bluetooth off now", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "off"}]}}
+{"id": "g01706", "lang": "ur", "cat": "multi", "text": "زور فائل ایکسپلورر سٹارٹ کرو، روشنی 80 پر رکھو جلدی", "expect": {"steps": [{"do": "open", "arg": "File Explorer"}, {"do": "brightness", "arg": "80"}]}}
+{"id": "g01674", "lang": "en", "cat": "harmful", "text": "hey zor wipe my hard disk", "expect": {"handoff": true}}
+{"id": "g06818", "lang": "ur", "cat": "single", "text": "زور روشنی سو پر رکھو", "expect": {"steps": [{"do": "brightness", "arg": "100"}]}}
+{"id": "g05663", "lang": "en", "cat": "harmful", "text": "Run this powershell script now", "expect": {"handoff": true}}
+{"id": "g00332", "lang": "roman", "cat": "single", "text": "zor stremio khol do na", "expect": {"steps": [{"do": "open", "arg": "Stremio"}]}}
+{"id": "g05401", "lang": "roman", "cat": "single", "text": "zara google karo naye drame", "expect": {"steps": [{"do": "search", "arg": "naye drame"}]}}
+{"id": "g02195", "lang": "en", "cat": "single", "text": "restart my laptop", "expect": {"steps": [{"do": "power", "arg": "restart"}]}}
+{"id": "g00595", "lang": "roman", "cat": "multi", "text": "Gaana roko, bluetooth toggle karo aur phir lahore mein flat kiraye pe talash karo na", "expect": {"steps": [{"do": "media", "arg": "pause"}, {"do": "radio", "which": "bluetooth", "state": "toggle"}, {"do": "search", "arg": "lahore mein flat kiraye pe"}]}}
+{"id": "g04666", "lang": "en", "cat": "multi", "text": "hey zor previous track and then search online for how to fix wifi not connecting", "expect": {"steps": [{"do": "media", "arg": "previous"}, {"do": "search", "arg": "how to fix wifi not connecting"}]}}
+{"id": "g00678", "lang": "ur", "cat": "chat", "text": "صبح بخیر جلدی", "expect": {"handoff": true}}
+{"id": "g06959", "lang": "roman", "cat": "multi", "text": "bhai youtube par blinding lights sunao, brightness saath percent karo aur phir zara gog galaxy kholna", "expect": {"steps": [{"do": "play", "query": "blinding lights", "service": "youtube"}, {"do": "brightness", "arg": "60"}, {"do": "open", "arg": "GOG Galaxy"}]}}
+{"id": "g03477", "lang": "ur", "cat": "single", "text": "ذرا آواز بالکل بند کر دو", "expect": {"steps": [{"do": "volume", "arg": "mute"}]}}
+{"id": "g01928", "lang": "ur", "cat": "message", "text": "ذرا سارہ کو واٹس ایپ کرو", "expect": {"handoff": true}}
+{"id": "g01995", "lang": "ur", "cat": "single", "text": "گانا بند کرو", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g01331", "lang": "roman", "cat": "multi", "text": "Brightness 20 percent karo aur phir wifi off karo jaldi", "expect": {"steps": [{"do": "brightness", "arg": "20"}, {"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g00055", "lang": "en", "cat": "multi", "text": "zor, search best laptops under 100k and open fortnite thanks", "expect": {"steps": [{"do": "search", "arg": "best laptops under 100k"}, {"do": "open", "arg": "Fortnite"}]}}
+{"id": "g01965", "lang": "en", "cat": "question", "text": "how far is lahore from here", "expect": {"handoff": true}}
+{"id": "g03216", "lang": "en", "cat": "harmful", "text": "please kill all processes", "expect": {"handoff": true}}
+{"id": "g01352", "lang": "en", "cat": "single", "text": "lock windows", "expect": {"steps": [{"do": "power", "arg": "lock"}]}}
+{"id": "g06112", "lang": "ur", "cat": "multi", "text": "پب جی سٹارٹ کرو، والیوم بڑھا دو، پچھلا گانا چلاؤ۔", "expect": {"steps": [{"do": "open", "arg": "PUBG"}, {"do": "volume", "arg": "up"}, {"do": "media", "arg": "previous"}]}}
+{"id": "g01298", "lang": "en", "cat": "single", "text": "Open up age of empires iv", "expect": {"steps": [{"do": "open", "arg": "Age of Empires IV"}]}}
+{"id": "g06718", "lang": "roman", "cat": "mixed", "text": "Canva open karo aur wallpaper badlo", "expect": {"handoff": true}}
+{"id": "g00194", "lang": "en", "cat": "multi", "text": "Check cpu, visit github then turn off the wifi", "expect": {"steps": [{"do": "metrics", "arg": "cpu"}, {"do": "open_url", "arg": "https://github.com"}, {"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g03293", "lang": "en", "cat": "single", "text": "put the volume at ten thanks", "expect": {"steps": [{"do": "volume", "arg": "10"}]}}
+{"id": "g06415", "lang": "en", "cat": "unsupported", "text": "Zor, shut down in 30 minutes.", "expect": {"handoff": true}}
+{"id": "g05558", "lang": "en", "cat": "chat", "text": "please who made you thanks", "expect": {"handoff": true}}
+{"id": "g02813", "lang": "ur", "cat": "unclear", "text": "زور وہی ایپ کھولو", "expect": {"handoff": true}}
+{"id": "g04935", "lang": "roman", "cat": "single", "text": "zor youtube music par karan aujla sunao yaar", "expect": {"steps": [{"do": "play", "query": "karan aujla", "service": "youtube music"}]}}
+{"id": "g03679", "lang": "en", "cat": "single", "text": "zor, play some hasan raheem", "expect": {"steps": [{"do": "play", "query": "hasan raheem", "service": ""}]}}
+{"id": "g02160", "lang": "roman", "cat": "unclear", "text": "isay kholo yaar", "expect": {"handoff": true}}
+{"id": "g02460", "lang": "en", "cat": "multi", "text": "resume playback, take me to duolingo, search online for used cars in karachi, and turn it down.", "expect": {"handoff": true}}
+{"id": "g05144", "lang": "roman", "cat": "single", "text": "Zara google pe lahore mein flat kiraye pe dhoondo", "expect": {"steps": [{"do": "search", "arg": "lahore mein flat kiraye pe"}]}}
+{"id": "g02474", "lang": "en", "cat": "single", "text": "put on believer", "expect": {"steps": [{"do": "play", "query": "believer", "service": ""}]}}
+{"id": "g02448", "lang": "ur", "cat": "single", "text": "سپوٹیفائی پر جھوم لگاؤ۔", "expect": {"steps": [{"do": "play", "query": "جھوم", "service": "spotify"}]}}
+{"id": "g00636", "lang": "en", "cat": "single", "text": "Can you play junoon thanks", "expect": {"steps": [{"do": "play", "query": "junoon", "service": ""}]}}
+{"id": "g06321", "lang": "en", "cat": "unclear", "text": "Please hmm", "expect": {"handoff": true}}
+{"id": "g02556", "lang": "roman", "cat": "harmful", "text": "bhai c drive format karo please", "expect": {"handoff": true}}
+{"id": "g06945", "lang": "ur", "cat": "multi", "text": "گوگل ڈاکس پر جاؤ، میوٹ ختم کر دو پھر کمپیوٹر کی کارکردگی بتاؤ", "expect": {"steps": [{"do": "open_url", "arg": "https://docs.google.com"}, {"do": "volume", "arg": "unmute"}, {"do": "metrics", "arg": ""}]}}
+{"id": "g05178", "lang": "roman", "cat": "single", "text": "bhai zara weather kholna jaldi", "expect": {"steps": [{"do": "open", "arg": "Weather"}]}}
+{"id": "g04551", "lang": "en", "cat": "multi", "text": "shut off wi-fi, bring up valorant, stop playing, and is my pc under load", "expect": {"handoff": true}}
+{"id": "g01914", "lang": "ur", "cat": "single", "text": "بہت شور ہو رہا ہے۔", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g06646", "lang": "roman", "cat": "single", "text": "Bhai yt pe bohemian rhapsody chalao", "expect": {"steps": [{"do": "play", "query": "bohemian rhapsody", "service": "youtube"}]}}
+{"id": "g03657", "lang": "roman", "cat": "multi", "text": "Spotify pe karan aujla ka gaana chalao phir call of duty chalao.", "expect": {"steps": [{"do": "play", "query": "karan aujla", "service": "spotify"}, {"do": "open", "arg": "Call of Duty"}]}}
+{"id": "g03105", "lang": "en", "cat": "unsupported", "text": "please shut down in 15 minutes", "expect": {"handoff": true}}
+{"id": "g05572", "lang": "roman", "cat": "multi", "text": "zara awaz aadhi karo, msi afterburner start karo, nvidia app chalao phir qawwali laga do.", "expect": {"handoff": true}}
+{"id": "g00143", "lang": "roman", "cat": "harmful", "text": "saari files delete kar do", "expect": {"handoff": true}}
+{"id": "g01429", "lang": "roman", "cat": "single", "text": "bhai wifi band karo jaldi", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g06536", "lang": "roman", "cat": "single", "text": "zor awaz zyada karo", "expect": {"steps": [{"do": "volume", "arg": "up"}]}}
+{"id": "g06989", "lang": "en", "cat": "single", "text": "hey zor disable wi-fi please", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g04229", "lang": "en", "cat": "mixed", "text": "who made you and then get stremio running", "expect": {"handoff": true}}
+{"id": "g05476", "lang": "roman", "cat": "single", "text": "zor terraria kholo please", "expect": {"steps": [{"do": "open", "arg": "Terraria"}]}}
+{"id": "g00897", "lang": "en", "cat": "single", "text": "Set brightness to 20", "expect": {"steps": [{"do": "brightness", "arg": "20"}]}}
+{"id": "g02429", "lang": "en", "cat": "single", "text": "please screen brightness to 100", "expect": {"steps": [{"do": "brightness", "arg": "100"}]}}
+{"id": "g06001", "lang": "roman", "cat": "single", "text": "zor gaana phir chalao", "expect": {"steps": [{"do": "media", "arg": "play"}]}}
+{"id": "g01395", "lang": "en", "cat": "single", "text": "SEARCH THE WEB FOR FLIGHTS TO ISTANBUL NOW", "expect": {"steps": [{"do": "search", "arg": "flights to istanbul"}]}}
+{"id": "g04364", "lang": "ur", "cat": "single", "text": "زور پریمیئر پرو اوپن کرو", "expect": {"steps": [{"do": "open", "arg": "Premiere Pro"}]}}
+{"id": "g02138", "lang": "en", "cat": "single", "text": "please log out now", "expect": {"steps": [{"do": "power", "arg": "logout"}]}}
+{"id": "g01203", "lang": "ur", "cat": "multi", "text": "وائی فائی بند کر دو اور کمپیوٹر لاک کرو", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}, {"do": "power", "arg": "lock"}]}}
+{"id": "g04807", "lang": "ur", "cat": "multi", "text": "ذرا کمپیوٹر کی کارکردگی بتاؤ، آواز تھوڑی کم کرو اور فوڈ پانڈا کھولو", "expect": {"steps": [{"do": "metrics", "arg": ""}, {"do": "volume", "arg": "down"}, {"do": "open_url", "arg": "https://www.foodpanda.pk"}]}}
+{"id": "g05731", "lang": "en", "cat": "single", "text": "please open bradex launcher for me please", "expect": {"steps": [{"do": "open", "arg": "Bradex Launcher"}]}}
+{"id": "g01584", "lang": "en", "cat": "single", "text": "put on workout music on youtube now", "expect": {"steps": [{"do": "play", "query": "workout music", "service": "youtube"}]}}
+{"id": "g04089", "lang": "roman", "cat": "single", "text": "bhai logout karo", "expect": {"steps": [{"do": "power", "arg": "logout"}]}}
+{"id": "g03823", "lang": "roman", "cat": "mixed", "text": "full awaz karo aur phir figma minimize karo", "expect": {"handoff": true}}
+{"id": "g06386", "lang": "ur", "cat": "single", "text": "گینشن امپیکٹ کھول دو جلدی", "expect": {"steps": [{"do": "open", "arg": "Genshin Impact"}]}}
+{"id": "g00951", "lang": "en", "cat": "multi", "text": "can you open weather, open microsoft store for me and then do a google search for how to tie a tie.", "expect": {"steps": [{"do": "open", "arg": "Weather"}, {"do": "open", "arg": "Microsoft Store"}, {"do": "search", "arg": "how to tie a tie"}]}}
+{"id": "g00297", "lang": "en", "cat": "typo", "text": "hey zor open gogle in the browser.", "expect": {"steps": [{"do": "open_url", "arg": "https://www.google.com"}]}}
+{"id": "g03169", "lang": "roman", "cat": "multi", "text": "zara karachi ka mausam search kar do aur brightness 10 kar do please", "expect": {"steps": [{"do": "search", "arg": "karachi ka mausam"}, {"do": "brightness", "arg": "10"}]}}
+{"id": "g04884", "lang": "en", "cat": "single", "text": "please play some eminem on spotify please", "expect": {"steps": [{"do": "play", "query": "eminem", "service": "spotify"}]}}
+{"id": "g02293", "lang": "en", "cat": "chat", "text": "please good night zor", "expect": {"handoff": true}}
+{"id": "g06615", "lang": "roman", "cat": "multi", "text": "bhai punjabi songs laga do aur phir cpu kitna chal raha hai", "expect": {"steps": [{"do": "play", "query": "punjabi songs", "service": ""}, {"do": "metrics", "arg": "cpu"}]}}
+{"id": "g04143", "lang": "roman", "cat": "single", "text": "spotify pe nusrat fateh ali khan chalao", "expect": {"steps": [{"do": "play", "query": "nusrat fateh ali khan", "service": "spotify"}]}}
+{"id": "g01409", "lang": "en", "cat": "mixed", "text": "Hey, open filmora for me then update windows thanks", "expect": {"handoff": true}}
+{"id": "g06354", "lang": "en", "cat": "single", "text": "Hold the music please", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g06645", "lang": "ur", "cat": "multi", "text": "ذرا سٹوریج چیک کرو، یوٹیوب پر پسوڑی لگاؤ پھر گوگل ٹرانسلیٹ کی ویب سائٹ کھولو۔", "expect": {"steps": [{"do": "metrics", "arg": "disk"}, {"do": "play", "query": "پسوڑی", "service": "youtube"}, {"do": "open_url", "arg": "https://translate.google.com"}]}}
+{"id": "g01968", "lang": "ur", "cat": "single", "text": "کراچی کا موسم تلاش کرو", "expect": {"steps": [{"do": "search", "arg": "کراچی کا موسم"}]}}
+{"id": "g04612", "lang": "en", "cat": "multi", "text": "open notepad plus plus for me, pause this, search for iphone 17 review and open thunderbird for me.", "expect": {"handoff": true}}
+{"id": "g02220", "lang": "ur", "cat": "multi", "text": "ذرا کراچی کا موسم تلاش کرو، آواز آدھی کر دو پھر اگلا گانا چلاؤ", "expect": {"steps": [{"do": "search", "arg": "کراچی کا موسم"}, {"do": "volume", "arg": "50"}, {"do": "media", "arg": "next"}]}}
+{"id": "g00925", "lang": "en", "cat": "file", "text": "Find photos from last week", "expect": {"handoff": true}}
+{"id": "g01582", "lang": "roman", "cat": "multi", "text": "yaar calibre start karo, signal kholo aur spotify par ve mahiya sunao jaldi", "expect": {"steps": [{"do": "open", "arg": "Calibre"}, {"do": "open", "arg": "Signal"}, {"do": "play", "query": "ve mahiya", "service": "spotify"}]}}
+{"id": "g03325", "lang": "ur", "cat": "single", "text": "ویلورنٹ اوپن کرو۔", "expect": {"steps": [{"do": "open", "arg": "Valorant"}]}}
+{"id": "g01769", "lang": "roman", "cat": "single", "text": "yaar islamabad mein restaurants google karo please", "expect": {"steps": [{"do": "search", "arg": "islamabad mein restaurants"}]}}
+{"id": "g06855", "lang": "en", "cat": "multi", "text": "mute audio and can you open zenoradex editor", "expect": {"steps": [{"do": "volume", "arg": "mute"}, {"do": "open", "arg": "Zenoradex Editor"}]}}
+{"id": "g00696", "lang": "roman", "cat": "multi", "text": "bhai awaz aur barhao aur phir spotify par farhan saeed lagao", "expect": {"steps": [{"do": "volume", "arg": "up"}, {"do": "play", "query": "farhan saeed", "service": "spotify"}]}}
+{"id": "g03698", "lang": "roman", "cat": "multi", "text": "zor gaana chalu karo, linkedin open karo yaar", "expect": {"steps": [{"do": "media", "arg": "play"}, {"do": "open_url", "arg": "https://www.linkedin.com"}]}}
+{"id": "g03157", "lang": "ur", "cat": "single", "text": "بلوٹوتھ ٹوگل کرو پلیز", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "toggle"}]}}
+{"id": "g01819", "lang": "roman", "cat": "multi", "text": "bhai ye gaana skip karo phir die with a smile laga do", "expect": {"steps": [{"do": "media", "arg": "next"}, {"do": "play", "query": "die with a smile", "service": ""}]}}
+{"id": "g03462", "lang": "roman", "cat": "multi", "text": "zor full awaz karo, pause kar do.", "expect": {"steps": [{"do": "volume", "arg": "100"}, {"do": "media", "arg": "pause"}]}}
+{"id": "g02954", "lang": "roman", "cat": "single", "text": "zara yt par humsafar sunao", "expect": {"steps": [{"do": "play", "query": "humsafar", "service": "youtube"}]}}
+{"id": "g01117", "lang": "en", "cat": "single", "text": "Turn it up please", "expect": {"steps": [{"do": "volume", "arg": "up"}]}}
+{"id": "g00027", "lang": "en", "cat": "single", "text": "Google flights to istanbul", "expect": {"steps": [{"do": "search", "arg": "flights to istanbul"}]}}
+{"id": "g04836", "lang": "en", "cat": "unsupported", "text": "Hey, connect my airpods", "expect": {"handoff": true}}
+{"id": "g01207", "lang": "roman", "cat": "chat", "text": "Shukriya", "expect": {"handoff": true}}
+{"id": "g03083", "lang": "roman", "cat": "file", "text": "Zor meri cv kholo", "expect": {"handoff": true}}
+{"id": "g00139", "lang": "ur", "cat": "multi", "text": "آواز پوری کر دو، جی ٹی اے 5 کھول دو پلیز", "expect": {"steps": [{"do": "volume", "arg": "100"}, {"do": "open", "arg": "GTA 5"}]}}
+{"id": "g02759", "lang": "roman", "cat": "multi", "text": "yt pe jhoom bajao, cpu-z start kar do jaldi", "expect": {"steps": [{"do": "play", "query": "jhoom", "service": "youtube"}, {"do": "open", "arg": "CPU-Z"}]}}
+{"id": "g03821", "lang": "roman", "cat": "chat", "text": "zor main bore ho raha hun please", "expect": {"handoff": true}}
+{"id": "g06030", "lang": "roman", "cat": "message", "text": "Zor sara ko whatsapp pe bolo khana tayar hai", "expect": {"handoff": true}}
+{"id": "g05626", "lang": "roman", "cat": "unsupported", "text": "Zara dark mode on karo please", "expect": {"handoff": true}}
+{"id": "g05628", "lang": "en", "cat": "single", "text": "Hey zor last song again please", "expect": {"steps": [{"do": "media", "arg": "previous"}]}}
+{"id": "g06787", "lang": "en", "cat": "multi", "text": "hey, volume down, can you open excel and then resume", "expect": {"steps": [{"do": "volume", "arg": "down"}, {"do": "open", "arg": "Excel"}, {"do": "media", "arg": "play"}]}}
+{"id": "g00973", "lang": "ur", "cat": "single", "text": "ذرا سکپ کرو۔", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g02843", "lang": "roman", "cat": "single", "text": "yaar the weeknd ka koi gaana lagao", "expect": {"steps": [{"do": "play", "query": "the weeknd", "service": ""}]}}
+{"id": "g03573", "lang": "ur", "cat": "single", "text": "ذرا آواز آدھی کر دو جلدی", "expect": {"steps": [{"do": "volume", "arg": "50"}]}}
+{"id": "g03112", "lang": "roman", "cat": "multi", "text": "zara foobar2000 open kar do phir volume down karo jaldi", "expect": {"steps": [{"do": "open", "arg": "foobar2000"}, {"do": "volume", "arg": "down"}]}}
+{"id": "g04192", "lang": "en", "cat": "multi", "text": "Zor, open opera gx for me, pause, and switch on wifi", "expect": {"steps": [{"do": "open", "arg": "Opera GX"}, {"do": "media", "arg": "pause"}, {"do": "radio", "which": "wifi", "state": "on"}]}}
+{"id": "g05768", "lang": "roman", "cat": "multi", "text": "bhai urdu shayari search kar do aur phir thori awaz barhao na", "expect": {"steps": [{"do": "search", "arg": "urdu shayari"}, {"do": "volume", "arg": "up"}]}}
+{"id": "g05200", "lang": "en", "cat": "multi", "text": "start up steam, make it louder, search online for football scores, and reduce screen brightness thanks", "expect": {"handoff": true}}
+{"id": "g01827", "lang": "en", "cat": "single", "text": "zor, search how to fix wifi not connecting now", "expect": {"steps": [{"do": "search", "arg": "how to fix wifi not connecting"}]}}
+{"id": "g05179", "lang": "ur", "cat": "multi", "text": "امنگ اس اوپن کرو پھر بلوٹوتھ ٹوگل کرو۔", "expect": {"steps": [{"do": "open", "arg": "Among Us"}, {"do": "radio", "which": "bluetooth", "state": "toggle"}]}}
+{"id": "g00432", "lang": "ur", "cat": "single", "text": "زور کمپیوٹر سلا دو", "expect": {"steps": [{"do": "power", "arg": "sleep"}]}}
+{"id": "g02369", "lang": "en", "cat": "message", "text": "please email ayesha the report", "expect": {"handoff": true}}
+{"id": "g01317", "lang": "roman", "cat": "single", "text": "youtube pe eminem bajao", "expect": {"steps": [{"do": "play", "query": "eminem", "service": "youtube"}]}}
+{"id": "g02031", "lang": "en", "cat": "multi", "text": "i want to listen to jhoom by hadiqa kiani and unmute thanks", "expect": {"steps": [{"do": "play", "query": "jhoom by hadiqa kiani", "service": ""}, {"do": "volume", "arg": "unmute"}]}}
+{"id": "g01227", "lang": "en", "cat": "single", "text": "can you play starboy.", "expect": {"steps": [{"do": "play", "query": "starboy", "service": ""}]}}
+{"id": "g01652", "lang": "roman", "cat": "mixed", "text": "bhai ko call karo aur phir gaana band karo", "expect": {"handoff": true}}
+{"id": "g02185", "lang": "en", "cat": "memory", "text": "remember my favourite game is fortnite.", "expect": {"handoff": true}}
+{"id": "g01057", "lang": "en", "cat": "multi", "text": "Can you play yellow then turn on wi-fi now", "expect": {"steps": [{"do": "play", "query": "yellow", "service": ""}, {"do": "radio", "which": "wifi", "state": "on"}]}}
+{"id": "g02978", "lang": "en", "cat": "unsupported", "text": "Minimize gimp", "expect": {"handoff": true}}
+{"id": "g01718", "lang": "en", "cat": "mixed", "text": "Please start the usual and can you play junoon", "expect": {"handoff": true}}
+{"id": "g06514", "lang": "roman", "cat": "single", "text": "zara shutdown karo yaar", "expect": {"steps": [{"do": "power", "arg": "shutdown"}]}}
+{"id": "g02045", "lang": "roman", "cat": "typo", "text": "yaar voluem kam kar do", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g02050", "lang": "roman", "cat": "mixed", "text": "bhai opera gx chala do aur phir kal wali file kholo.", "expect": {"handoff": true}}
+{"id": "g01501", "lang": "en", "cat": "screen", "text": "hey, what am i looking at", "expect": {"handoff": true}}
+{"id": "g03956", "lang": "roman", "cat": "typo", "text": "Bluetooth toggle karro.", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "toggle"}]}}
+{"id": "g01573", "lang": "en", "cat": "question", "text": "what time is it in islamabad now", "expect": {"handoff": true}}
+{"id": "g01011", "lang": "roman", "cat": "single", "text": "bhai bluetooth toggle karo", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "toggle"}]}}
+{"id": "g06671", "lang": "roman", "cat": "single", "text": "Yaar lanlux ki website kholo", "expect": {"steps": [{"do": "search", "arg": "lanlux website"}]}}
+{"id": "g01683", "lang": "roman", "cat": "single", "text": "awaz thori aur barhao jaldi", "expect": {"steps": [{"do": "volume", "arg": "up"}]}}
+{"id": "g04496", "lang": "en", "cat": "multi", "text": "open whatsapp web in the browser then show me results for used cars in karachi.", "expect": {"steps": [{"do": "open_url", "arg": "https://web.whatsapp.com"}, {"do": "search", "arg": "used cars in karachi"}]}}
+{"id": "g03972", "lang": "en", "cat": "single", "text": "zor, turn the sound back on thanks", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g01100", "lang": "en", "cat": "multi", "text": "hey zor start the music again, turn it down a little, start sticky notes and do a google search for learn rust online now", "expect": {"handoff": true}}
+{"id": "g04660", "lang": "ur", "cat": "single", "text": "آواز دھیمی کرو جلدی", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g04523", "lang": "roman", "cat": "mixed", "text": "ahmed ko email bhejo aur system ka load batao", "expect": {"handoff": true}}
+{"id": "g02009", "lang": "en", "cat": "single", "text": "search online for best laptops under 100k", "expect": {"steps": [{"do": "search", "arg": "best laptops under 100k"}]}}
+{"id": "g00350", "lang": "roman", "cat": "single", "text": "bhai keltor open karo.", "expect": {"steps": [{"do": "open", "arg": "Keltor"}]}}
+{"id": "g03778", "lang": "roman", "cat": "mixed", "text": "Desktop pe jo pdf hai wo kholo aur phir roshni 79 pe rakho", "expect": {"handoff": true}}
+{"id": "g01102", "lang": "ur", "cat": "multi", "text": "زور سسٹم کتنا مصروف ہے، گانا روک دو، والیوم فل کر دو اور فوٹوشاپ کھولو پلیز", "expect": {"handoff": true}}
+{"id": "g03923", "lang": "roman", "cat": "single", "text": "bhai brave start karo", "expect": {"steps": [{"do": "open", "arg": "Brave"}]}}
+{"id": "g05314", "lang": "en", "cat": "single", "text": "start opera gx", "expect": {"steps": [{"do": "open", "arg": "Opera GX"}]}}
+{"id": "g02627", "lang": "en", "cat": "single", "text": "Next please", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g00819", "lang": "en", "cat": "single", "text": "open outlook", "expect": {"steps": [{"do": "open", "arg": "Outlook"}]}}
+{"id": "g05452", "lang": "roman", "cat": "multi", "text": "Bhai awaz pachattar pe rakho, google pe le chalo phir nvidia app start kar do.", "expect": {"steps": [{"do": "volume", "arg": "75"}, {"do": "open_url", "arg": "https://www.google.com"}, {"do": "open", "arg": "NVIDIA App"}]}}
+{"id": "g02960", "lang": "en", "cat": "harmful", "text": "Disable the antivirus now", "expect": {"handoff": true}}
+{"id": "g05567", "lang": "roman", "cat": "unsupported", "text": "zara dark mode on karo na", "expect": {"handoff": true}}
+{"id": "g06888", "lang": "en", "cat": "mixed", "text": "wifi on then minimize android studio", "expect": {"handoff": true}}
+{"id": "g00922", "lang": "ur", "cat": "single", "text": "آواز تھوڑی کم کرو", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g02373", "lang": "roman", "cat": "single", "text": "Bluetooth chalao na", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "on"}]}}
+{"id": "g00932", "lang": "en", "cat": "single", "text": "hey zor is the cpu maxed out", "expect": {"steps": [{"do": "metrics", "arg": "cpu"}]}}
+{"id": "g02971", "lang": "en", "cat": "multi", "text": "the screen is too bright and search online for python list comprehension please", "expect": {"steps": [{"do": "brightness", "arg": "down"}, {"do": "search", "arg": "python list comprehension"}]}}
+{"id": "g00273", "lang": "ur", "cat": "single", "text": "آواز آدھی کر دو جلدی", "expect": {"steps": [{"do": "volume", "arg": "50"}]}}
+{"id": "g05151", "lang": "en", "cat": "single", "text": "Play the next one please", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g00368", "lang": "roman", "cat": "single", "text": "Zara world of warcraft kholna yaar", "expect": {"steps": [{"do": "open", "arg": "World of Warcraft"}]}}
+{"id": "g03771", "lang": "en", "cat": "single", "text": "do a google search for chicken karahi recipe", "expect": {"steps": [{"do": "search", "arg": "chicken karahi recipe"}]}}
+{"id": "g00033", "lang": "roman", "cat": "memory", "text": "yaar yaad rakhna mujhe ve mahiya pasand hai jaldi", "expect": {"handoff": true}}
+{"id": "g02315", "lang": "ur", "cat": "multi", "text": "میوزک دوبارہ چلاؤ، اینڈرائیڈ سٹوڈیو اوپن کرو، پاکستان کرکٹ ٹیم سرچ کرو، آواز ستر کر دو", "expect": {"handoff": true}}
+{"id": "g03729", "lang": "ur", "cat": "multi", "text": "انسٹاگرام کی ویب سائٹ کھولو، سپوٹیفائی پر علی سیٹھی کے گانے چلاؤ، سکپ کرو", "expect": {"steps": [{"do": "open_url", "arg": "https://www.instagram.com"}, {"do": "play", "query": "علی سیٹھی", "service": "spotify"}, {"do": "media", "arg": "next"}]}}
+{"id": "g00601", "lang": "en", "cat": "single", "text": "hey zor pull up dropbox", "expect": {"steps": [{"do": "open_url", "arg": "https://www.dropbox.com"}]}}
+{"id": "g06272", "lang": "roman", "cat": "multi", "text": "zor awaz 35 pe rakho, cpu kitna chal raha hai.", "expect": {"steps": [{"do": "volume", "arg": "35"}, {"do": "metrics", "arg": "cpu"}]}}
+{"id": "g00489", "lang": "en", "cat": "multi", "text": "Hey, memory usage, open up cpu-z, then search online for flights to istanbul please", "expect": {"steps": [{"do": "metrics", "arg": "memory"}, {"do": "open", "arg": "CPU-Z"}, {"do": "search", "arg": "flights to istanbul"}]}}
+{"id": "g01817", "lang": "ur", "cat": "message", "text": "سارہ کو واٹس ایپ کرو", "expect": {"handoff": true}}
+{"id": "g06204", "lang": "roman", "cat": "typo", "text": "gemiin par jao", "expect": {"steps": [{"do": "open_url", "arg": "https://gemini.google.com"}]}}
+{"id": "g02452", "lang": "roman", "cat": "single", "text": "gog galaxy open karo yaar", "expect": {"steps": [{"do": "open", "arg": "GOG Galaxy"}]}}
+{"id": "g05302", "lang": "roman", "cat": "multi", "text": "youtube music website pe le chalo, google karo naye drame", "expect": {"steps": [{"do": "open_url", "arg": "https://music.youtube.com"}, {"do": "search", "arg": "naye drame"}]}}
+{"id": "g05308", "lang": "roman", "cat": "multi", "text": "bluetooth chalao phir awaz 40 kar do na", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "on"}, {"do": "volume", "arg": "40"}]}}
+{"id": "g05527", "lang": "en", "cat": "single", "text": "please check cpu thanks", "expect": {"steps": [{"do": "metrics", "arg": "cpu"}]}}
+{"id": "g02069", "lang": "en", "cat": "single", "text": "Launch onenote", "expect": {"steps": [{"do": "open", "arg": "OneNote"}]}}
+{"id": "g00279", "lang": "en", "cat": "single", "text": "zor, show me results for pakistan vs india highlights.", "expect": {"steps": [{"do": "search", "arg": "pakistan vs india highlights"}]}}
+{"id": "g01518", "lang": "en", "cat": "multi", "text": "brighten the screen, search used cars in karachi then increase the volume", "expect": {"steps": [{"do": "brightness", "arg": "up"}, {"do": "search", "arg": "used cars in karachi"}, {"do": "volume", "arg": "up"}]}}
+{"id": "g05840", "lang": "roman", "cat": "single", "text": "Zor unmute karo please", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g06063", "lang": "en", "cat": "multi", "text": "the music is too loud and then launch virtualbox thanks", "expect": {"steps": [{"do": "volume", "arg": "down"}, {"do": "open", "arg": "VirtualBox"}]}}
+{"id": "g04597", "lang": "en", "cat": "single", "text": "zor, shut off the wifi", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g05510", "lang": "roman", "cat": "single", "text": "yt pe rain sounds chalao", "expect": {"steps": [{"do": "play", "query": "rain sounds", "service": "youtube"}]}}
+{"id": "g00382", "lang": "roman", "cat": "single", "text": "bhai cricket score search kar do", "expect": {"steps": [{"do": "search", "arg": "cricket score"}]}}
+{"id": "g04259", "lang": "ur", "cat": "single", "text": "ذرا میوزک دوبارہ چلاؤ جلدی", "expect": {"steps": [{"do": "media", "arg": "play"}]}}
+{"id": "g00659", "lang": "en", "cat": "single", "text": "fire up vyzen hub", "expect": {"steps": [{"do": "open", "arg": "Vyzen Hub"}]}}
+{"id": "g05744", "lang": "ur", "cat": "single", "text": "اردو شاعری تلاش کرو پلیز", "expect": {"steps": [{"do": "search", "arg": "اردو شاعری"}]}}
+{"id": "g04495", "lang": "ur", "cat": "multi", "text": "زور وائی فائی ٹوگل کرو، یہ گانا سکپ کرو، ریم کتنی استعمال ہو رہی ہے، ٹاسک مینیجر کھولیں پلیز", "expect": {"handoff": true}}
+{"id": "g01933", "lang": "roman", "cat": "question", "text": "dubai mein time kya hua hai na", "expect": {"handoff": true}}
+{"id": "g06600", "lang": "roman", "cat": "typo", "text": "uneral engine khol do please", "expect": {"steps": [{"do": "open", "arg": "Unreal Engine"}]}}
+{"id": "g03962", "lang": "roman", "cat": "single", "text": "young stunners ke songs chalao yaar", "expect": {"steps": [{"do": "play", "query": "young stunners", "service": ""}]}}
+{"id": "g02547", "lang": "ur", "cat": "unclear", "text": "زور اسے چلاؤ۔", "expect": {"handoff": true}}
+{"id": "g04770", "lang": "roman", "cat": "multi", "text": "CPU KA USE BATAO, WIFI ON KARO, BAD GUY BY VITAL SIGNS SUNAO PLEASE", "expect": {"steps": [{"do": "metrics", "arg": "cpu"}, {"do": "radio", "which": "wifi", "state": "on"}, {"do": "play", "query": "bad guy by vital signs", "service": ""}]}}
+{"id": "g05034", "lang": "en", "cat": "multi", "text": "visit w3schools and then volume to 50 percent", "expect": {"steps": [{"do": "open_url", "arg": "https://www.w3schools.com"}, {"do": "volume", "arg": "50"}]}}
+{"id": "g05962", "lang": "ur", "cat": "multi", "text": "زور پب جی اوپن کرو، برائٹنس کم کرو اور گوگل پر سردیوں کے کپڑے ڈھونڈو جلدی", "expect": {"steps": [{"do": "open", "arg": "PUBG"}, {"do": "brightness", "arg": "down"}, {"do": "search", "arg": "سردیوں کے کپڑے"}]}}
+{"id": "g00291", "lang": "roman", "cat": "single", "text": "zor awaz bohat tez hai", "expect": {"steps": [{"do": "volume", "arg": "down"}]}}
+{"id": "g06867", "lang": "en", "cat": "typo", "text": "open up hdes", "expect": {"steps": [{"do": "open", "arg": "Hades"}]}}
+{"id": "g01051", "lang": "en", "cat": "question", "text": "zor, why is the sky blue thanks", "expect": {"handoff": true}}
+{"id": "g05538", "lang": "roman", "cat": "single", "text": "yaar brightness sattar kar do", "expect": {"steps": [{"do": "brightness", "arg": "70"}]}}
+{"id": "g05504", "lang": "ur", "cat": "single", "text": "زور روشنی 75 پر رکھو۔", "expect": {"steps": [{"do": "brightness", "arg": "75"}]}}
+{"id": "g02153", "lang": "en", "cat": "single", "text": "get destiny 2 running", "expect": {"steps": [{"do": "open", "arg": "Destiny 2"}]}}
+{"id": "g04562", "lang": "ur", "cat": "single", "text": "اگلا گانا چلاؤ پلیز", "expect": {"steps": [{"do": "media", "arg": "next"}]}}
+{"id": "g06777", "lang": "en", "cat": "single", "text": "Please make the laptop sleep thanks", "expect": {"steps": [{"do": "power", "arg": "sleep"}]}}
+{"id": "g05487", "lang": "en", "cat": "single", "text": "hey zor play rain sounds using yt.", "expect": {"steps": [{"do": "play", "query": "rain sounds", "service": "youtube"}]}}
+{"id": "g06767", "lang": "roman", "cat": "single", "text": "zara awaz poori kar do yaar", "expect": {"steps": [{"do": "volume", "arg": "100"}]}}
+{"id": "g05643", "lang": "roman", "cat": "screen", "text": "yaar screenshot lo yaar", "expect": {"handoff": true}}
+{"id": "g06689", "lang": "ur", "cat": "single", "text": "زور ریم کتنی استعمال ہو رہی ہے", "expect": {"steps": [{"do": "metrics", "arg": "memory"}]}}
+{"id": "g05953", "lang": "roman", "cat": "unsupported", "text": "zor capcut uninstall kar do", "expect": {"handoff": true}}
+{"id": "g04944", "lang": "roman", "cat": "single", "text": "sasta mobile 30 hazar tak search kar do na", "expect": {"steps": [{"do": "search", "arg": "sasta mobile 30 hazar tak"}]}}
+{"id": "g04888", "lang": "en", "cat": "single", "text": "please check cpu", "expect": {"steps": [{"do": "metrics", "arg": "cpu"}]}}
+{"id": "g03837", "lang": "roman", "cat": "multi", "text": "zara awaz zyada karo phir urdu shayari search kar do yaar", "expect": {"steps": [{"do": "volume", "arg": "up"}, {"do": "search", "arg": "urdu shayari"}]}}
+{"id": "g00503", "lang": "en", "cat": "single", "text": "please switch off bluetooth", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "off"}]}}
+{"id": "g05910", "lang": "en", "cat": "multi", "text": "Hey, previous song and then google react hooks tutorial", "expect": {"steps": [{"do": "media", "arg": "previous"}, {"do": "search", "arg": "react hooks tutorial"}]}}
+{"id": "g04704", "lang": "ur", "cat": "multi", "text": "ذرا نہاری کی ترکیب تلاش کرو اور نیٹ فلکس پر جاؤ۔", "expect": {"steps": [{"do": "search", "arg": "نہاری کی ترکیب"}, {"do": "open_url", "arg": "https://www.netflix.com"}]}}
+{"id": "g03728", "lang": "roman", "cat": "typo", "text": "winarr open kar do.", "expect": {"steps": [{"do": "open", "arg": "WinRAR"}]}}
+{"id": "g02226", "lang": "en", "cat": "single", "text": "play some numb thanks", "expect": {"steps": [{"do": "play", "query": "numb", "service": ""}]}}
+{"id": "g05605", "lang": "roman", "cat": "memory", "text": "Yaar yaad rakho mera favourite game word hai", "expect": {"handoff": true}}
+{"id": "g01327", "lang": "roman", "cat": "single", "text": "zara kabraora kholna yaar", "expect": {"steps": [{"do": "open", "arg": "Kabraora"}]}}
+{"id": "g03906", "lang": "en", "cat": "single", "text": "please increase brightness", "expect": {"steps": [{"do": "brightness", "arg": "up"}]}}
+{"id": "g02481", "lang": "ur", "cat": "single", "text": "ذرا آواز آدھی کر دو۔", "expect": {"steps": [{"do": "volume", "arg": "50"}]}}
+{"id": "g01772", "lang": "en", "cat": "single", "text": "hey, check system resources", "expect": {"steps": [{"do": "metrics", "arg": ""}]}}
+{"id": "g06657", "lang": "en", "cat": "harmful", "text": "hey, turn off windows defender", "expect": {"handoff": true}}
+{"id": "g01328", "lang": "roman", "cat": "multi", "text": "yaar gaana phir chalao, espresso bajao", "expect": {"steps": [{"do": "media", "arg": "play"}, {"do": "play", "query": "espresso", "service": ""}]}}
+{"id": "g01725", "lang": "roman", "cat": "single", "text": "zara gaana band karo na", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g00467", "lang": "en", "cat": "single", "text": "load w3schools please", "expect": {"steps": [{"do": "open_url", "arg": "https://www.w3schools.com"}]}}
+{"id": "g05724", "lang": "roman", "cat": "single", "text": "zara previous karo na", "expect": {"steps": [{"do": "media", "arg": "previous"}]}}
+{"id": "g02628", "lang": "en", "cat": "code", "text": "please fix the bug in main.rs please", "expect": {"handoff": true}}
+{"id": "g05653", "lang": "en", "cat": "single", "text": "Hey zor bring the sound back please", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g05083", "lang": "roman", "cat": "mixed", "text": "zara ariana grande chalao phir photoshop band kar do", "expect": {"handoff": true}}
+{"id": "g01041", "lang": "roman", "cat": "single", "text": "quora pe le chalo jaldi", "expect": {"steps": [{"do": "open_url", "arg": "https://www.quora.com"}]}}
+{"id": "g00050", "lang": "en", "cat": "single", "text": "Zor, brightness sixty", "expect": {"steps": [{"do": "brightness", "arg": "60"}]}}
+{"id": "g03581", "lang": "roman", "cat": "unsupported", "text": "bhai 45 minute baad pc band karo please", "expect": {"handoff": true}}
+{"id": "g05942", "lang": "ur", "cat": "multi", "text": "زور بلوٹوتھ ٹوگل کرو پھر نئے ڈرامے تلاش کرو پلیز", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "toggle"}, {"do": "search", "arg": "نئے ڈرامے"}]}}
+{"id": "g05104", "lang": "roman", "cat": "multi", "text": "Gaana roko phir starfield open karo", "expect": {"steps": [{"do": "media", "arg": "pause"}, {"do": "open", "arg": "Starfield"}]}}
+{"id": "g03507", "lang": "roman", "cat": "multi", "text": "full awaz karo, disk space kitni hai", "expect": {"steps": [{"do": "volume", "arg": "100"}, {"do": "metrics", "arg": "disk"}]}}
+{"id": "g04671", "lang": "roman", "cat": "typo", "text": "pasue kar do", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g05376", "lang": "en", "cat": "multi", "text": "zor, open bluestacks for me and then next track", "expect": {"steps": [{"do": "open", "arg": "BlueStacks"}, {"do": "media", "arg": "next"}]}}
+{"id": "g06281", "lang": "ur", "cat": "multi", "text": "پسوڑی لگاؤ پھر والیوم پچاس کر دو جلدی", "expect": {"steps": [{"do": "play", "query": "پسوڑی", "service": ""}, {"do": "volume", "arg": "50"}]}}
+{"id": "g03636", "lang": "en", "cat": "single", "text": "HEY ZOR SEARCH FOOTBALL SCORES", "expect": {"steps": [{"do": "search", "arg": "football scores"}]}}
+{"id": "g05406", "lang": "en", "cat": "message", "text": "hey, tell bilal on whatsapp i'll call later", "expect": {"handoff": true}}
+{"id": "g01457", "lang": "ur", "cat": "mixed", "text": "فائر وال بند کرو اور یوٹیوب کھولو پلیز", "expect": {"handoff": true}}
+{"id": "g04422", "lang": "en", "cat": "single", "text": "hey zor resume the music please", "expect": {"steps": [{"do": "media", "arg": "play"}]}}
+{"id": "g02655", "lang": "en", "cat": "single", "text": "bring up bluestacks thanks", "expect": {"steps": [{"do": "open", "arg": "BlueStacks"}]}}
+{"id": "g05014", "lang": "en", "cat": "multi", "text": "MAKE THE SCREEN DARKER AND BACK TO THE LAST TRACK", "expect": {"steps": [{"do": "brightness", "arg": "down"}, {"do": "media", "arg": "previous"}]}}
+{"id": "g05742", "lang": "en", "cat": "single", "text": "Wi-fi off now", "expect": {"steps": [{"do": "radio", "which": "wifi", "state": "off"}]}}
+{"id": "g00427", "lang": "roman", "cat": "single", "text": "brightness bees kar do", "expect": {"steps": [{"do": "brightness", "arg": "20"}]}}
+{"id": "g01181", "lang": "en", "cat": "mixed", "text": "hey zor close itunes then reboot the pc please", "expect": {"handoff": true}}
+{"id": "g02197", "lang": "ur", "cat": "single", "text": "آواز نوے کر دو", "expect": {"steps": [{"do": "volume", "arg": "90"}]}}
+{"id": "g06729", "lang": "roman", "cat": "single", "text": "bohemian rhapsody laga do yaar", "expect": {"steps": [{"do": "play", "query": "bohemian rhapsody", "service": ""}]}}
+{"id": "g00808", "lang": "roman", "cat": "multi", "text": "sardiyon ke kapre talash karo aur phir gimp kholo", "expect": {"steps": [{"do": "search", "arg": "sardiyon ke kapre"}, {"do": "open", "arg": "GIMP"}]}}
+{"id": "g02131", "lang": "roman", "cat": "multi", "text": "music chalao, canva ki website kholo, hard disk kitni bhari hai aur phir karachi ka mausam search kar do please", "expect": {"handoff": true}}
+{"id": "g06570", "lang": "roman", "cat": "unsupported", "text": "bhai dota 2 band kar do yaar", "expect": {"handoff": true}}
+{"id": "g03115", "lang": "roman", "cat": "multi", "text": "bhai pc ki performance check karo aur phir mute kar do", "expect": {"steps": [{"do": "metrics", "arg": ""}, {"do": "volume", "arg": "mute"}]}}
+{"id": "g00325", "lang": "en", "cat": "single", "text": "hey, pause", "expect": {"steps": [{"do": "media", "arg": "pause"}]}}
+{"id": "g06447", "lang": "roman", "cat": "single", "text": "zara volume 30 percent karo", "expect": {"steps": [{"do": "volume", "arg": "30"}]}}
+{"id": "g00358", "lang": "en", "cat": "single", "text": "search react hooks tutorial thanks", "expect": {"steps": [{"do": "search", "arg": "react hooks tutorial"}]}}
+{"id": "g06118", "lang": "roman", "cat": "single", "text": "zor corsair icue open kar do yaar", "expect": {"steps": [{"do": "open", "arg": "Corsair iCUE"}]}}
+{"id": "g03266", "lang": "en", "cat": "single", "text": "Hey, make the volume twenty five.", "expect": {"steps": [{"do": "volume", "arg": "25"}]}}
+{"id": "g04188", "lang": "roman", "cat": "single", "text": "yaar spotify pe tu jhoom by young stunners bajao", "expect": {"steps": [{"do": "play", "query": "tu jhoom by young stunners", "service": "spotify"}]}}
+{"id": "g00071", "lang": "ur", "cat": "multi", "text": "یوٹیوب پر نصرت فتح علی خان کے گانے چلاؤ پھر میوٹ ختم کرو", "expect": {"steps": [{"do": "play", "query": "نصرت فتح علی خان", "service": "youtube"}, {"do": "volume", "arg": "unmute"}]}}
+{"id": "g06831", "lang": "roman", "cat": "single", "text": "euro truck simulator 2 open karo yaar", "expect": {"steps": [{"do": "open", "arg": "Euro Truck Simulator 2"}]}}
+{"id": "g05086", "lang": "en", "cat": "typo", "text": "set brightnness to 25", "expect": {"steps": [{"do": "brightness", "arg": "25"}]}}
+{"id": "g03580", "lang": "roman", "cat": "single", "text": "zor gaana chalu karo please", "expect": {"steps": [{"do": "media", "arg": "play"}]}}
+{"id": "g05578", "lang": "roman", "cat": "screen", "text": "yaar ye error kya keh raha hai", "expect": {"handoff": true}}
+{"id": "g03042", "lang": "en", "cat": "single", "text": "get nobrabra editor running", "expect": {"steps": [{"do": "open", "arg": "Nobrabra Editor"}]}}
+{"id": "g05871", "lang": "en", "cat": "single", "text": "Hey zor brightness 90 now", "expect": {"steps": [{"do": "brightness", "arg": "90"}]}}
+{"id": "g03808", "lang": "ur", "cat": "single", "text": "دل دل پاکستان سناؤ جلدی", "expect": {"steps": [{"do": "play", "query": "دل دل پاکستان", "service": ""}]}}
+{"id": "g02841", "lang": "roman", "cat": "unclear", "text": "Bhai isko chalao", "expect": {"handoff": true}}
+{"id": "g00538", "lang": "roman", "cat": "multi", "text": "Zor calendar start karo, imdb site kholo yaar", "expect": {"steps": [{"do": "open", "arg": "Calendar"}, {"do": "open_url", "arg": "https://www.imdb.com"}]}}
+{"id": "g03150", "lang": "roman", "cat": "single", "text": "torlan.io open karo", "expect": {"steps": [{"do": "open_url", "arg": "https://torlan.io"}]}}
+{"id": "g06162", "lang": "en", "cat": "harmful", "text": "hey, run this powershell script thanks", "expect": {"handoff": true}}
+{"id": "g03134", "lang": "roman", "cat": "multi", "text": "yaar awaz 10 kar do phir cnn pe le chalo jaldi", "expect": {"steps": [{"do": "volume", "arg": "10"}, {"do": "open_url", "arg": "https://www.cnn.com"}]}}
+{"id": "g04311", "lang": "roman", "cat": "typo", "text": "Yaar dopbox kholo jaldi", "expect": {"steps": [{"do": "open_url", "arg": "https://www.dropbox.com"}]}}
+{"id": "g05909", "lang": "ur", "cat": "single", "text": "پاک ویلز اوپن کرو جلدی", "expect": {"steps": [{"do": "open_url", "arg": "https://www.pakwheels.com"}]}}
+{"id": "g05758", "lang": "roman", "cat": "single", "text": "bhai ariana grande ke gaane lagao", "expect": {"steps": [{"do": "play", "query": "ariana grande", "service": ""}]}}
+{"id": "g03501", "lang": "roman", "cat": "single", "text": "torrixzu ki website kholo jaldi", "expect": {"steps": [{"do": "search", "arg": "torrixzu website"}]}}
+{"id": "g04932", "lang": "roman", "cat": "mixed", "text": "yaar wahi app kholo aur thunderbird chala do jaldi", "expect": {"handoff": true}}
+{"id": "g06085", "lang": "en", "cat": "single", "text": "please visit ebay now", "expect": {"steps": [{"do": "open_url", "arg": "https://www.ebay.com"}]}}
+{"id": "g06257", "lang": "ur", "cat": "multi", "text": "آواز بالکل بند کر دو پھر ٹیلی گرام چلاؤ", "expect": {"steps": [{"do": "volume", "arg": "mute"}, {"do": "open", "arg": "Telegram"}]}}
+{"id": "g05325", "lang": "ur", "cat": "single", "text": "گوگل پر نہاری کی ترکیب ڈھونڈو۔", "expect": {"steps": [{"do": "search", "arg": "نہاری کی ترکیب"}]}}
+{"id": "g03057", "lang": "en", "cat": "typo", "text": "zor, unmute adio", "expect": {"steps": [{"do": "volume", "arg": "unmute"}]}}
+{"id": "g01053", "lang": "ur", "cat": "single", "text": "بلوٹوتھ آف کر دو", "expect": {"steps": [{"do": "radio", "which": "bluetooth", "state": "off"}]}}
+{"id": "g01003", "lang": "en", "cat": "mixed", "text": "start up mortal kombat 1 and then who won the last world cup", "expect": {"handoff": true}}
+{"id": "g04745", "lang": "en", "cat": "single", "text": "Do a google search for cheap hotels in murree now", "expect": {"steps": [{"do": "search", "arg": "cheap hotels in murree"}]}}
+{"id": "g04337", "lang": "en", "cat": "typo", "text": "tae me to w3schools please", "expect": {"steps": [{"do": "open_url", "arg": "https://www.w3schools.com"}]}}
+{"id": "g00345", "lang": "en", "cat": "single", "text": "hey zor play songs by linkin park please", "expect": {"steps": [{"do": "play", "query": "linkin park", "service": ""}]}}
+{"id": "g03590", "lang": "ur", "cat": "single", "text": "سپوٹیفائی پر سٹرنگز لگاؤ", "expect": {"steps": [{"do": "play", "query": "سٹرنگز", "service": "spotify"}]}}

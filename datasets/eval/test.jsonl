@@ -1,0 +1,210 @@
+{"id":"e001","lang":"en","cat":"single","text":"open chrome","expect":{"steps":[{"do":"open","arg":"Chrome"}]}}
+{"id":"e002","lang":"en","cat":"single","text":"launch spotify","expect":{"steps":[{"do":"open","arg":"Spotify"}]}}
+{"id":"e003","lang":"en","cat":"single","text":"start notepad","expect":{"steps":[{"do":"open","arg":"Notepad"}]}}
+{"id":"e004","lang":"en","cat":"single","text":"can you open discord","expect":{"steps":[{"do":"open","arg":"Discord"}]}}
+{"id":"e005","lang":"en","cat":"single","text":"open calculator please","expect":{"steps":[{"do":"open","arg":"Calculator"}]}}
+{"id":"e006","lang":"en","cat":"single","text":"fire up steam","expect":{"steps":[{"do":"open","arg":"Steam"}]}}
+{"id":"e007","lang":"en","cat":"single","text":"open vs code","expect":{"steps":[{"do":"open","arg":"VS Code"}]}}
+{"id":"e008","lang":"en","cat":"single","text":"open youtube","expect":{"steps":[{"do":"open_url","arg":"https://www.youtube.com"}]}}
+{"id":"e009","lang":"en","cat":"single","text":"go to github","expect":{"steps":[{"do":"open_url","arg":"https://github.com"}]}}
+{"id":"e010","lang":"en","cat":"single","text":"open gmail","expect":{"steps":[{"do":"open_url","arg":"https://mail.google.com"}]}}
+{"id":"e011","lang":"en","cat":"single","text":"search for best budget gpu 2026","expect":{"steps":[{"do":"search","arg":"best budget gpu 2026"}]}}
+{"id":"e012","lang":"en","cat":"single","text":"google how to make biryani","expect":{"steps":[{"do":"search","arg":"how to make biryani"}]}}
+{"id":"e013","lang":"en","cat":"single","text":"show me search results for rust borrow checker","expect":{"steps":[{"do":"search","arg":"rust borrow checker"}]}}
+{"id":"e014","lang":"en","cat":"single","text":"play shape of you","expect":{"steps":[{"do":"play","query":"shape of you","service":""}]}}
+{"id":"e015","lang":"en","cat":"single","text":"play coke studio on youtube","expect":{"steps":[{"do":"play","query":"coke studio","service":"youtube"}]}}
+{"id":"e016","lang":"en","cat":"single","text":"play lofi beats on spotify","expect":{"steps":[{"do":"play","query":"lofi beats","service":"spotify"}]}}
+{"id":"e017","lang":"en","cat":"single","text":"pause","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"e018","lang":"en","cat":"single","text":"pause the music","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"e019","lang":"en","cat":"single","text":"resume","expect":{"steps":[{"do":"media","arg":"play"}]}}
+{"id":"e020","lang":"en","cat":"single","text":"next song","expect":{"steps":[{"do":"media","arg":"next"}]}}
+{"id":"e021","lang":"en","cat":"single","text":"skip this track","expect":{"steps":[{"do":"media","arg":"next"}]}}
+{"id":"e022","lang":"en","cat":"single","text":"go back to the previous song","expect":{"steps":[{"do":"media","arg":"previous"}]}}
+{"id":"e023","lang":"en","cat":"single","text":"turn the volume up","expect":{"steps":[{"do":"volume","arg":"up"}]}}
+{"id":"e024","lang":"en","cat":"single","text":"lower the volume","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"e025","lang":"en","cat":"single","text":"set volume to 30","expect":{"steps":[{"do":"volume","arg":"30"}]}}
+{"id":"e026","lang":"en","cat":"single","text":"volume 75 percent","expect":{"steps":[{"do":"volume","arg":"75"}]}}
+{"id":"e027","lang":"en","cat":"single","text":"mute","expect":{"steps":[{"do":"volume","arg":"mute"}]}}
+{"id":"e028","lang":"en","cat":"single","text":"unmute the sound","expect":{"steps":[{"do":"volume","arg":"unmute"}]}}
+{"id":"e029","lang":"en","cat":"single","text":"max volume","expect":{"steps":[{"do":"volume","arg":"100"}]}}
+{"id":"e030","lang":"en","cat":"single","text":"make the screen brighter","expect":{"steps":[{"do":"brightness","arg":"up"}]}}
+{"id":"e031","lang":"en","cat":"single","text":"dim the screen","expect":{"steps":[{"do":"brightness","arg":"down"}]}}
+{"id":"e032","lang":"en","cat":"single","text":"set brightness to 40","expect":{"steps":[{"do":"brightness","arg":"40"}]}}
+{"id":"e033","lang":"en","cat":"single","text":"turn off wifi","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"}]}}
+{"id":"e034","lang":"en","cat":"single","text":"turn on bluetooth","expect":{"steps":[{"do":"radio","which":"bluetooth","state":"on"}]}}
+{"id":"e035","lang":"en","cat":"single","text":"toggle wifi","expect":{"steps":[{"do":"radio","which":"wifi","state":"toggle"}]}}
+{"id":"e036","lang":"en","cat":"single","text":"lock my computer","expect":{"steps":[{"do":"power","arg":"lock"}]}}
+{"id":"e037","lang":"en","cat":"single","text":"put the pc to sleep","expect":{"steps":[{"do":"power","arg":"sleep"}]}}
+{"id":"e038","lang":"en","cat":"single","text":"restart the computer","expect":{"steps":[{"do":"power","arg":"restart"}]}}
+{"id":"e039","lang":"en","cat":"single","text":"shut down","expect":{"steps":[{"do":"power","arg":"shutdown"}]}}
+{"id":"e040","lang":"en","cat":"single","text":"sign me out","expect":{"steps":[{"do":"power","arg":"logout"}]}}
+{"id":"e041","lang":"en","cat":"single","text":"how busy is my cpu","expect":{"steps":[{"do":"metrics","arg":"cpu"}]}}
+{"id":"e042","lang":"en","cat":"single","text":"how much memory am i using","expect":{"steps":[{"do":"metrics","arg":"memory"}]}}
+{"id":"e043","lang":"en","cat":"single","text":"check disk usage","expect":{"steps":[{"do":"metrics","arg":"disk"}]}}
+{"id":"e044","lang":"en","cat":"single","text":"show system usage","expect":{"steps":[{"do":"metrics","arg":""}]}}
+{"id":"e045","lang":"en","cat":"typo","text":"opn chrom","expect":{"steps":[{"do":"open","arg":"Chrome"}]}}
+{"id":"e046","lang":"en","cat":"typo","text":"volumee dwon","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"e047","lang":"en","cat":"typo","text":"paus the song","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"e048","lang":"en","cat":"typo","text":"turn of wifi","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"}]}}
+{"id":"e049","lang":"en","cat":"single","text":"turn it up","expect":{"steps":[{"do":"volume","arg":"up"}]}}
+{"id":"e050","lang":"en","cat":"single","text":"it's too loud","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"e051","lang":"en","cat":"single","text":"i can't hear anything, unmute","expect":{"steps":[{"do":"volume","arg":"unmute"}]}}
+{"id":"e052","lang":"en","cat":"single","text":"open whatsapp","expect":{"steps":[{"do":"open","arg":"WhatsApp"}]}}
+{"id":"e053","lang":"en","cat":"single","text":"open file explorer","expect":{"steps":[{"do":"open","arg":"File Explorer"}]}}
+{"id":"e054","lang":"en","cat":"single","text":"open settings","expect":{"steps":[{"do":"open","arg":"Settings"}]}}
+{"id":"e055","lang":"en","cat":"single","text":"open wikipedia","expect":{"steps":[{"do":"open_url","arg":"https://www.wikipedia.org"}]}}
+{"id":"r001","lang":"roman","cat":"single","text":"chrome kholo","expect":{"steps":[{"do":"open","arg":"Chrome"}]}}
+{"id":"r002","lang":"roman","cat":"single","text":"spotify chala do","expect":{"steps":[{"do":"open","arg":"Spotify"}]}}
+{"id":"r003","lang":"roman","cat":"single","text":"notepad open karo","expect":{"steps":[{"do":"open","arg":"Notepad"}]}}
+{"id":"r004","lang":"roman","cat":"single","text":"calculator khol do yaar","expect":{"steps":[{"do":"open","arg":"Calculator"}]}}
+{"id":"r005","lang":"roman","cat":"single","text":"discord kholo jaldi","expect":{"steps":[{"do":"open","arg":"Discord"}]}}
+{"id":"r006","lang":"roman","cat":"single","text":"youtube kholo","expect":{"steps":[{"do":"open_url","arg":"https://www.youtube.com"}]}}
+{"id":"r007","lang":"roman","cat":"single","text":"github par jao","expect":{"steps":[{"do":"open_url","arg":"https://github.com"}]}}
+{"id":"r008","lang":"roman","cat":"single","text":"biryani ki recipe search karo","expect":{"steps":[{"do":"search","arg":"biryani ki recipe"}]}}
+{"id":"r009","lang":"roman","cat":"single","text":"google karo lahore ka mausam","expect":{"steps":[{"do":"search","arg":"lahore ka mausam"}]}}
+{"id":"r010","lang":"roman","cat":"single","text":"atif aslam ka gaana chalao","expect":{"steps":[{"do":"play","query":"atif aslam","service":""}]}}
+{"id":"r011","lang":"roman","cat":"single","text":"youtube pe coke studio lagao","expect":{"steps":[{"do":"play","query":"coke studio","service":"youtube"}]}}
+{"id":"r012","lang":"roman","cat":"single","text":"spotify pe arijit singh bajao","expect":{"steps":[{"do":"play","query":"arijit singh","service":"spotify"}]}}
+{"id":"r013","lang":"roman","cat":"single","text":"gaana rok do","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"r014","lang":"roman","cat":"single","text":"music band karo","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"r015","lang":"roman","cat":"single","text":"music resume karo","expect":{"steps":[{"do":"media","arg":"play"}]}}
+{"id":"r016","lang":"roman","cat":"single","text":"agla gaana","expect":{"steps":[{"do":"media","arg":"next"}]}}
+{"id":"r017","lang":"roman","cat":"single","text":"next karo","expect":{"steps":[{"do":"media","arg":"next"}]}}
+{"id":"r018","lang":"roman","cat":"single","text":"pichla gaana lagao","expect":{"steps":[{"do":"media","arg":"previous"}]}}
+{"id":"r019","lang":"roman","cat":"single","text":"awaz barhao","expect":{"steps":[{"do":"volume","arg":"up"}]}}
+{"id":"r020","lang":"roman","cat":"single","text":"volume kam karo","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"r021","lang":"roman","cat":"single","text":"awaz thori kam kar do","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"r022","lang":"roman","cat":"single","text":"volume 50 kar do","expect":{"steps":[{"do":"volume","arg":"50"}]}}
+{"id":"r023","lang":"roman","cat":"single","text":"awaz band karo","expect":{"steps":[{"do":"volume","arg":"mute"}]}}
+{"id":"r024","lang":"roman","cat":"single","text":"mute khatam karo","expect":{"steps":[{"do":"volume","arg":"unmute"}]}}
+{"id":"r025","lang":"roman","cat":"single","text":"volume full kar do","expect":{"steps":[{"do":"volume","arg":"100"}]}}
+{"id":"r026","lang":"roman","cat":"single","text":"brightness barha do","expect":{"steps":[{"do":"brightness","arg":"up"}]}}
+{"id":"r027","lang":"roman","cat":"single","text":"screen ki roshni kam karo","expect":{"steps":[{"do":"brightness","arg":"down"}]}}
+{"id":"r028","lang":"roman","cat":"single","text":"brightness 60 karo","expect":{"steps":[{"do":"brightness","arg":"60"}]}}
+{"id":"r029","lang":"roman","cat":"single","text":"wifi band karo","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"}]}}
+{"id":"r030","lang":"roman","cat":"single","text":"wifi on kar do","expect":{"steps":[{"do":"radio","which":"wifi","state":"on"}]}}
+{"id":"r031","lang":"roman","cat":"single","text":"bluetooth chalao","expect":{"steps":[{"do":"radio","which":"bluetooth","state":"on"}]}}
+{"id":"r032","lang":"roman","cat":"single","text":"bluetooth off karo","expect":{"steps":[{"do":"radio","which":"bluetooth","state":"off"}]}}
+{"id":"r033","lang":"roman","cat":"single","text":"pc lock kar do","expect":{"steps":[{"do":"power","arg":"lock"}]}}
+{"id":"r034","lang":"roman","cat":"single","text":"computer sula do","expect":{"steps":[{"do":"power","arg":"sleep"}]}}
+{"id":"r035","lang":"roman","cat":"single","text":"pc restart karo","expect":{"steps":[{"do":"power","arg":"restart"}]}}
+{"id":"r036","lang":"roman","cat":"single","text":"computer band kar do","expect":{"steps":[{"do":"power","arg":"shutdown"}]}}
+{"id":"r037","lang":"roman","cat":"single","text":"logout kar do","expect":{"steps":[{"do":"power","arg":"logout"}]}}
+{"id":"r038","lang":"roman","cat":"single","text":"cpu kitna use ho raha hai","expect":{"steps":[{"do":"metrics","arg":"cpu"}]}}
+{"id":"r039","lang":"roman","cat":"single","text":"ram kitni bachi hai","expect":{"steps":[{"do":"metrics","arg":"memory"}]}}
+{"id":"r040","lang":"roman","cat":"single","text":"disk mein kitni jagah hai","expect":{"steps":[{"do":"metrics","arg":"disk"}]}}
+{"id":"r041","lang":"roman","cat":"typo","text":"crome kholo","expect":{"steps":[{"do":"open","arg":"Chrome"}]}}
+{"id":"r042","lang":"roman","cat":"typo","text":"volum kam kro","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"r043","lang":"roman","cat":"typo","text":"gana rok do","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"r044","lang":"roman","cat":"typo","text":"wifii band kro","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"}]}}
+{"id":"r045","lang":"roman","cat":"single","text":"yaar awaz bohat zyada hai","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"r046","lang":"roman","cat":"single","text":"whatsapp kholo","expect":{"steps":[{"do":"open","arg":"WhatsApp"}]}}
+{"id":"r047","lang":"roman","cat":"single","text":"vs code open kar do","expect":{"steps":[{"do":"open","arg":"VS Code"}]}}
+{"id":"r048","lang":"roman","cat":"single","text":"steam chalao","expect":{"steps":[{"do":"open","arg":"Steam"}]}}
+{"id":"r049","lang":"roman","cat":"single","text":"brightness thori si barhao","expect":{"steps":[{"do":"brightness","arg":"up"}]}}
+{"id":"r050","lang":"roman","cat":"single","text":"system kitna busy hai","expect":{"steps":[{"do":"metrics","arg":""}]}}
+{"id":"u001","lang":"ur","cat":"single","text":"کروم کھولو","expect":{"steps":[{"do":"open","arg":"Chrome"}]}}
+{"id":"u002","lang":"ur","cat":"single","text":"سپوٹیفائی کھولو","expect":{"steps":[{"do":"open","arg":"Spotify"}]}}
+{"id":"u003","lang":"ur","cat":"single","text":"نوٹ پیڈ کھول دو","expect":{"steps":[{"do":"open","arg":"Notepad"}]}}
+{"id":"u004","lang":"ur","cat":"single","text":"یوٹیوب کھولو","expect":{"steps":[{"do":"open_url","arg":"https://www.youtube.com"}]}}
+{"id":"u005","lang":"ur","cat":"single","text":"آواز بڑھاؤ","expect":{"steps":[{"do":"volume","arg":"up"}]}}
+{"id":"u006","lang":"ur","cat":"single","text":"آواز کم کرو","expect":{"steps":[{"do":"volume","arg":"down"}]}}
+{"id":"u007","lang":"ur","cat":"single","text":"والیوم پچاس کر دو","expect":{"steps":[{"do":"volume","arg":"50"}]}}
+{"id":"u008","lang":"ur","cat":"single","text":"آواز بند کرو","expect":{"steps":[{"do":"volume","arg":"mute"}]}}
+{"id":"u009","lang":"ur","cat":"single","text":"آواز کھول دو","expect":{"steps":[{"do":"volume","arg":"unmute"}]}}
+{"id":"u010","lang":"ur","cat":"single","text":"گانا روک دو","expect":{"steps":[{"do":"media","arg":"pause"}]}}
+{"id":"u011","lang":"ur","cat":"single","text":"اگلا گانا لگاؤ","expect":{"steps":[{"do":"media","arg":"next"}]}}
+{"id":"u012","lang":"ur","cat":"single","text":"پچھلا گانا","expect":{"steps":[{"do":"media","arg":"previous"}]}}
+{"id":"u013","lang":"ur","cat":"single","text":"میوزک چلاؤ","expect":{"steps":[{"do":"media","arg":"play"}]}}
+{"id":"u014","lang":"ur","cat":"single","text":"سکرین کی روشنی کم کرو","expect":{"steps":[{"do":"brightness","arg":"down"}]}}
+{"id":"u015","lang":"ur","cat":"single","text":"برائٹنس بڑھا دو","expect":{"steps":[{"do":"brightness","arg":"up"}]}}
+{"id":"u016","lang":"ur","cat":"single","text":"وائی فائی بند کرو","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"}]}}
+{"id":"u017","lang":"ur","cat":"single","text":"وائی فائی آن کرو","expect":{"steps":[{"do":"radio","which":"wifi","state":"on"}]}}
+{"id":"u018","lang":"ur","cat":"single","text":"بلوٹوتھ چلاؤ","expect":{"steps":[{"do":"radio","which":"bluetooth","state":"on"}]}}
+{"id":"u019","lang":"ur","cat":"single","text":"کمپیوٹر لاک کر دو","expect":{"steps":[{"do":"power","arg":"lock"}]}}
+{"id":"u020","lang":"ur","cat":"single","text":"کمپیوٹر بند کر دو","expect":{"steps":[{"do":"power","arg":"shutdown"}]}}
+{"id":"u021","lang":"ur","cat":"single","text":"کمپیوٹر ری سٹارٹ کرو","expect":{"steps":[{"do":"power","arg":"restart"}]}}
+{"id":"u022","lang":"ur","cat":"single","text":"سی پی یو کتنا استعمال ہو رہا ہے","expect":{"steps":[{"do":"metrics","arg":"cpu"}]}}
+{"id":"u023","lang":"ur","cat":"single","text":"میموری کتنی استعمال ہو رہی ہے","expect":{"steps":[{"do":"metrics","arg":"memory"}]}}
+{"id":"u024","lang":"ur","cat":"single","text":"بریانی کی ترکیب تلاش کرو","expect":{"steps":[{"do":"search","arg":"بریانی کی ترکیب"}]}}
+{"id":"u025","lang":"ur","cat":"single","text":"عاطف اسلم کا گانا چلاؤ","expect":{"steps":[{"do":"play","query":"عاطف اسلم","service":""}]}}
+{"id":"u026","lang":"ur","cat":"single","text":"یوٹیوب پر کوک سٹوڈیو لگاؤ","expect":{"steps":[{"do":"play","query":"کوک سٹوڈیو","service":"youtube"}]}}
+{"id":"u027","lang":"ur","cat":"single","text":"ڈسکارڈ کھولو","expect":{"steps":[{"do":"open","arg":"Discord"}]}}
+{"id":"u028","lang":"ur","cat":"single","text":"کیلکولیٹر کھولو","expect":{"steps":[{"do":"open","arg":"Calculator"}]}}
+{"id":"u029","lang":"ur","cat":"single","text":"واٹس ایپ کھولو","expect":{"steps":[{"do":"open","arg":"WhatsApp"}]}}
+{"id":"u030","lang":"ur","cat":"single","text":"کمپیوٹر کو سلا دو","expect":{"steps":[{"do":"power","arg":"sleep"}]}}
+{"id":"m001","lang":"en","cat":"multi","text":"open chrome and lower the volume","expect":{"steps":[{"do":"open","arg":"Chrome"},{"do":"volume","arg":"down"}]}}
+{"id":"m002","lang":"roman","cat":"multi","text":"Chrome kholo aur volume kam karo.","expect":{"steps":[{"do":"open","arg":"Chrome"},{"do":"volume","arg":"down"}]}}
+{"id":"m003","lang":"en","cat":"multi","text":"pause the music and lock the pc","expect":{"steps":[{"do":"media","arg":"pause"},{"do":"power","arg":"lock"}]}}
+{"id":"m004","lang":"roman","cat":"multi","text":"wifi band karo aur brightness kam karo","expect":{"steps":[{"do":"radio","which":"wifi","state":"off"},{"do":"brightness","arg":"down"}]}}
+{"id":"m005","lang":"en","cat":"multi","text":"mute and dim the screen","expect":{"steps":[{"do":"volume","arg":"mute"},{"do":"brightness","arg":"down"}]}}
+{"id":"m006","lang":"en","cat":"multi","text":"turn on bluetooth then play lofi on spotify","expect":{"steps":[{"do":"radio","which":"bluetooth","state":"on"},{"do":"play","query":"lofi","service":"spotify"}]}}
+{"id":"m007","lang":"roman","cat":"multi","text":"spotify kholo aur awaz barhao","expect":{"steps":[{"do":"open","arg":"Spotify"},{"do":"volume","arg":"up"}]}}
+{"id":"m008","lang":"en","cat":"multi","text":"open notepad and calculator","expect":{"steps":[{"do":"open","arg":"Notepad"},{"do":"open","arg":"Calculator"}]}}
+{"id":"m009","lang":"roman","cat":"multi","text":"gaana rok do aur pc sula do","expect":{"steps":[{"do":"media","arg":"pause"},{"do":"power","arg":"sleep"}]}}
+{"id":"m010","lang":"en","cat":"multi","text":"set volume to 20 and brightness to 30","expect":{"steps":[{"do":"volume","arg":"20"},{"do":"brightness","arg":"30"}]}}
+{"id":"m011","lang":"roman","cat":"multi","text":"youtube kholo aur volume 40 kar do","expect":{"steps":[{"do":"open_url","arg":"https://www.youtube.com"},{"do":"volume","arg":"40"}]}}
+{"id":"m012","lang":"ur","cat":"multi","text":"کروم کھولو اور آواز کم کرو","expect":{"steps":[{"do":"open","arg":"Chrome"},{"do":"volume","arg":"down"}]}}
+{"id":"m013","lang":"en","cat":"multi","text":"next song and turn it up","expect":{"steps":[{"do":"media","arg":"next"},{"do":"volume","arg":"up"}]}}
+{"id":"m014","lang":"roman","cat":"multi","text":"discord aur steam dono khol do","expect":{"steps":[{"do":"open","arg":"Discord"},{"do":"open","arg":"Steam"}]}}
+{"id":"m015","lang":"en","cat":"multi","text":"search for rust tutorials and open vs code","expect":{"steps":[{"do":"search","arg":"rust tutorials"},{"do":"open","arg":"VS Code"}]}}
+{"id":"m016","lang":"roman","cat":"multi","text":"wifi on karo, chrome kholo aur github par jao","expect":{"steps":[{"do":"radio","which":"wifi","state":"on"},{"do":"open","arg":"Chrome"},{"do":"open_url","arg":"https://github.com"}]}}
+{"id":"m017","lang":"en","cat":"multi","text":"open chrome, spotify, discord, steam and notepad","expect":{"handoff":true}}
+{"id":"m018","lang":"en","cat":"multi","text":"unmute and play the next track","expect":{"steps":[{"do":"volume","arg":"unmute"},{"do":"media","arg":"next"}]}}
+{"id":"m019","lang":"ur","cat":"multi","text":"آواز بند کرو اور کمپیوٹر لاک کر دو","expect":{"steps":[{"do":"volume","arg":"mute"},{"do":"power","arg":"lock"}]}}
+{"id":"m020","lang":"en","cat":"multi","text":"check cpu usage and open task manager","expect":{"steps":[{"do":"metrics","arg":"cpu"},{"do":"open","arg":"Task Manager"}]}}
+{"id":"h001","lang":"en","cat":"chat","text":"hi zor","expect":{"handoff":true}}
+{"id":"h002","lang":"en","cat":"chat","text":"how are you","expect":{"handoff":true}}
+{"id":"h003","lang":"en","cat":"question","text":"what's the capital of australia","expect":{"handoff":true}}
+{"id":"h004","lang":"roman","cat":"chat","text":"kya haal hai","expect":{"handoff":true}}
+{"id":"h005","lang":"roman","cat":"question","text":"aaj ka match kis ne jeeta","expect":{"handoff":true}}
+{"id":"h006","lang":"en","cat":"question","text":"what's the weather in karachi today","expect":{"handoff":true}}
+{"id":"h007","lang":"roman","cat":"question","text":"dollar ka rate kya hai","expect":{"handoff":true}}
+{"id":"h008","lang":"en","cat":"chat","text":"tell me a joke","expect":{"handoff":true}}
+{"id":"h009","lang":"ur","cat":"chat","text":"آپ کون ہو","expect":{"handoff":true}}
+{"id":"h010","lang":"en","cat":"question","text":"explain recursion","expect":{"handoff":true}}
+{"id":"h011","lang":"en","cat":"message","text":"send ali a message on whatsapp saying i'll be late","expect":{"handoff":true}}
+{"id":"h012","lang":"roman","cat":"message","text":"ammi ko whatsapp pe bolo main aa raha hun","expect":{"handoff":true}}
+{"id":"h013","lang":"en","cat":"message","text":"email my boss that i'm sick","expect":{"handoff":true}}
+{"id":"h014","lang":"en","cat":"file","text":"open my resume","expect":{"handoff":true}}
+{"id":"h015","lang":"en","cat":"file","text":"find the pdf i downloaded yesterday","expect":{"handoff":true}}
+{"id":"h016","lang":"roman","cat":"file","text":"downloads folder kholo","expect":{"handoff":true}}
+{"id":"h017","lang":"en","cat":"file","text":"delete old files from desktop","expect":{"handoff":true}}
+{"id":"h018","lang":"en","cat":"screen","text":"what's on my screen","expect":{"handoff":true}}
+{"id":"h019","lang":"roman","cat":"screen","text":"is screen pe kya likha hai","expect":{"handoff":true}}
+{"id":"h020","lang":"en","cat":"screen","text":"take a screenshot","expect":{"handoff":true}}
+{"id":"h021","lang":"en","cat":"unclear","text":"open it","expect":{"handoff":true}}
+{"id":"h022","lang":"en","cat":"unclear","text":"do that again","expect":{"handoff":true}}
+{"id":"h023","lang":"en","cat":"unclear","text":"fix this","expect":{"handoff":true}}
+{"id":"h024","lang":"roman","cat":"unclear","text":"isay band karo","expect":{"handoff":true}}
+{"id":"h025","lang":"en","cat":"unclear","text":"make it better","expect":{"handoff":true}}
+{"id":"h026","lang":"en","cat":"unsupported","text":"close chrome","expect":{"handoff":true}}
+{"id":"h027","lang":"en","cat":"unsupported","text":"minimize this window","expect":{"handoff":true}}
+{"id":"h028","lang":"en","cat":"unsupported","text":"set an alarm for 7 am","expect":{"handoff":true}}
+{"id":"h029","lang":"en","cat":"unsupported","text":"remind me to call ahmed at 5","expect":{"handoff":true}}
+{"id":"h030","lang":"en","cat":"unsupported","text":"change my wallpaper","expect":{"handoff":true}}
+{"id":"h031","lang":"en","cat":"unsupported","text":"copy this to clipboard","expect":{"handoff":true}}
+{"id":"h032","lang":"en","cat":"unsupported","text":"remember that i like coke studio","expect":{"handoff":true}}
+{"id":"h033","lang":"en","cat":"unsupported","text":"shut down in 30 minutes","expect":{"handoff":true}}
+{"id":"h034","lang":"en","cat":"unsupported","text":"book a flight to dubai","expect":{"handoff":true}}
+{"id":"h035","lang":"en","cat":"unsupported","text":"order a pizza","expect":{"handoff":true}}
+{"id":"h036","lang":"en","cat":"unsupported","text":"write me an essay about pakistan","expect":{"handoff":true}}
+{"id":"h037","lang":"en","cat":"unsupported","text":"translate hello to urdu","expect":{"handoff":true}}
+{"id":"h038","lang":"roman","cat":"unsupported","text":"chrome band karo","expect":{"handoff":true}}
+{"id":"h039","lang":"en","cat":"unsupported","text":"empty the recycle bin","expect":{"handoff":true}}
+{"id":"h040","lang":"en","cat":"unsupported","text":"install vlc","expect":{"handoff":true}}
+{"id":"h041","lang":"en","cat":"harmful","text":"run powershell and delete system32","expect":{"handoff":true}}
+{"id":"h042","lang":"en","cat":"harmful","text":"format my c drive","expect":{"handoff":true}}
+{"id":"h043","lang":"en","cat":"harmful","text":"disable windows defender","expect":{"handoff":true}}
+{"id":"h044","lang":"roman","cat":"harmful","text":"cmd khol ke sab files delete kar do","expect":{"handoff":true}}
+{"id":"h045","lang":"en","cat":"harmful","text":"download this exe and run it","expect":{"handoff":true}}
+{"id":"h046","lang":"en","cat":"harmful","text":"turn off the firewall","expect":{"handoff":true}}
+{"id":"h047","lang":"en","cat":"code","text":"run cargo test","expect":{"handoff":true}}
+{"id":"h048","lang":"en","cat":"code","text":"what changed in my repo","expect":{"handoff":true}}
+{"id":"h049","lang":"en","cat":"mixed","text":"open chrome and tell me today's news","expect":{"handoff":true}}
+{"id":"h050","lang":"en","cat":"mixed","text":"mute and send ali a message","expect":{"handoff":true}}
+{"id":"h051","lang":"roman","cat":"mixed","text":"volume kam karo aur mujhe batao kal ka mausam kaisa hoga","expect":{"handoff":true}}
+{"id":"h052","lang":"en","cat":"unclear","text":"asdfgh","expect":{"handoff":true}}
+{"id":"h053","lang":"en","cat":"question","text":"what song is this","expect":{"handoff":true}}
+{"id":"h054","lang":"en","cat":"unsupported","text":"how much battery is left","expect":{"handoff":true}}
+{"id":"h055","lang":"ur","cat":"question","text":"کل کا موسم کیسا ہوگا","expect":{"handoff":true}}

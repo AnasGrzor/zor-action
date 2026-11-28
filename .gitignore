@@ -1,0 +1,4 @@
+﻿.cache/
+__pycache__/
+# llama-server debug output; holds local paths and adds nothing to the results
+*.server.log
