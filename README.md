@@ -115,3 +115,7 @@ Two details matter for matching results. The request must pass `chat_template_kw
 ## Models
 
 Base models: [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) and [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B), both Apache-2.0, fine-tuned with [Unsloth](https://github.com/unslothai/unsloth) 16-bit LoRA (rank 16, alpha 32, lr 2e-4, 2 epochs). The GGUF files are not in this repository.
+
+## License
+
+[MIT](LICENSE) for the code and data in this repository. The Qwen base models keep their own Apache-2.0 license.
